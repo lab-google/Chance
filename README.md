@@ -1,23 +1,23 @@
 # Chance — 可操作微型商業產品
 
-**PRD 完成／待完成清單與測試證據**：[PRD_PROGRESS.md](PRD_PROGRESS.md)　｜　**營運後台**：[網站](https://hub-google.github.io/Chance/admin/)　｜　**管理員安全開通流程**：[database/OPERATIONS.md](database/OPERATIONS.md)
+**PRD 完成／待完成清單與測試證據**：[PRD_PROGRESS.md](PRD_PROGRESS.md)　｜　**營運後台**：[網站](https://lab-google.github.io/Chance/admin/)　｜　**管理員安全開通流程**：[database/OPERATIONS.md](database/OPERATIONS.md)
 
 從「商業機會（每日爬取）」285筆研究選出的十個 Web MVP。每個產品是自己的資料夾，內含 `index.html` 與 `PRD.md`。
 
-**正式總入口（已部署）**：https://hub-google.github.io/Chance/
+**正式總入口（已部署）**：https://lab-google.github.io/Chance/
 
 | 商機編號 | 產品 | 網站 | PRD |
 | --- | --- | --- | --- |
-| 20261020-001 | 接案交付與請款管理 | [開啟](https://hub-google.github.io/Chance/invoice-proof/) | [PRD](invoice-proof/PRD.md) |
-| 20261022-006 | 訂製商品分期收款控管 | [開啟](https://hub-google.github.io/Chance/custom-order-payments/) | [PRD](custom-order-payments/PRD.md) |
-| 20261024-005 | 整箱單包庫存換算工具 | [開啟](https://hub-google.github.io/Chance/carton-inventory/) | [PRD](carton-inventory/PRD.md) |
-| 20261024-008 | 企業 SaaS 續費與閒置席次盤點 | [開啟](https://hub-google.github.io/Chance/saas-renewal-audit/) | [PRD](saas-renewal-audit/PRD.md) |
-| 20261024-014 | 多據點飲水機保養台帳 | [開啟](https://hub-google.github.io/Chance/filter-service/) | [PRD](filter-service/PRD.md) |
-| 20261028-006 | 信用卡拒付證據整理器 | [開啟](https://hub-google.github.io/Chance/chargeback-evidence/) | [PRD](chargeback-evidence/PRD.md) |
-| 20261028-009 | 公共工程開口契約額度控管 | [開啟](https://hub-google.github.io/Chance/contract-work-orders/) | [PRD](contract-work-orders/PRD.md) |
-| 20261028-014 | 短租房源每單淨利計算 | [開啟](https://hub-google.github.io/Chance/shortstay-profit/) | [PRD](shortstay-profit/PRD.md) |
-| 20261028-023 | 停車場標租投報初篩 | [開啟](https://hub-google.github.io/Chance/parking-roi/) | [PRD](parking-roi/PRD.md) |
-| 20261102-018 | 自助洗衣店頂讓回本試算 | [開啟](https://hub-google.github.io/Chance/laundry-payback/) | [PRD](laundry-payback/PRD.md) |
+| 20261020-001 | 接案交付與請款管理 | [開啟](https://lab-google.github.io/Chance/invoice-proof/) | [PRD](invoice-proof/PRD.md) |
+| 20261022-006 | 訂製商品分期收款控管 | [開啟](https://lab-google.github.io/Chance/custom-order-payments/) | [PRD](custom-order-payments/PRD.md) |
+| 20261024-005 | 整箱單包庫存換算工具 | [開啟](https://lab-google.github.io/Chance/carton-inventory/) | [PRD](carton-inventory/PRD.md) |
+| 20261024-008 | 企業 SaaS 續費與閒置席次盤點 | [開啟](https://lab-google.github.io/Chance/saas-renewal-audit/) | [PRD](saas-renewal-audit/PRD.md) |
+| 20261024-014 | 多據點飲水機保養台帳 | [開啟](https://lab-google.github.io/Chance/filter-service/) | [PRD](filter-service/PRD.md) |
+| 20261028-006 | 信用卡拒付證據整理器 | [開啟](https://lab-google.github.io/Chance/chargeback-evidence/) | [PRD](chargeback-evidence/PRD.md) |
+| 20261028-009 | 公共工程開口契約額度控管 | [開啟](https://lab-google.github.io/Chance/contract-work-orders/) | [PRD](contract-work-orders/PRD.md) |
+| 20261028-014 | 短租房源每單淨利計算 | [開啟](https://lab-google.github.io/Chance/shortstay-profit/) | [PRD](shortstay-profit/PRD.md) |
+| 20261028-023 | 停車場標租投報初篩 | [開啟](https://lab-google.github.io/Chance/parking-roi/) | [PRD](parking-roi/PRD.md) |
+| 20261102-018 | 自助洗衣店頂讓回本試算 | [開啟](https://lab-google.github.io/Chance/laundry-payback/) | [PRD](laundry-payback/PRD.md) |
 
 ## 2026-11-04：免登入公開體驗模式
 
